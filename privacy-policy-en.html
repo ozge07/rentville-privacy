@@ -36,14 +36,14 @@
 <body>
 <h1>Rentville — Privacy Policy</h1>
 <p class="dil"><a href="privacy-policy.html">Türkçe</a> · English</p>
-<p class="kunye"><strong>Effective date:</strong> 13 December 2026 (previous versions: 12 December 2026, 17 November 2026)<br>
+<p class="kunye"><strong>Effective date:</strong> 14 December 2026 (previous versions: 13 December 2026, 12 December 2026, 17 November 2026)<br>
 <strong>App:</strong> Rentville (<code>com.bluelabsgames.rentville</code>)<br>
 <strong>Developer / data controller:</strong> Özge Cengiz (Blue Labs Games)<br>
 <strong>Contact:</strong> <a href="mailto:bluelabsgames@gmail.com">bluelabsgames@gmail.com</a></p>
 
 <h2>Summary</h2>
 <p>The game itself asks you for nothing. There is no account to create, no name or email is requested, and the game contains no analytics of our own.</p>
-<p>The game shows <strong>optional rewarded ads</strong>. These are served by Unity Ads, which collects your advertising ID, your approximate location, and technical details about your device. When you first open the game, you are asked whether you allow <strong>personalized ads</strong>. If you consent (18+ only), the ad software starts when the game launches; if you don't, it only runs when you choose to watch a rewarded ad yourself, and ads are not personalized. From version 1.0.3, if you have not consented, you are asked separately before your first ad to consent to the transfer of the data needed to show it to the USA; if you decline, no ad is shown and the ad software never runs. You can change your choice anytime in Settings → Privacy. Details below. Users in Türkiye can find the KVKK notice in the <a href="privacy-policy.html#kvkk">Turkish version</a> of this policy.</p>
+<p>The game shows <strong>optional rewarded ads</strong>. These are served by Unity Ads, which collects your advertising ID, a Unity user ID, your approximate location, technical details about your device, interactions within ads, app usage times, and diagnostics. When you first open the game, you are asked whether you allow <strong>personalized ads</strong>. If you consent (18+ only), the ad software starts when the game launches; if you don't, it only runs when you choose to watch a rewarded ad yourself, and ads are not personalized. From version 1.0.4, if you have not consented, you are asked separately before your first ad to consent to the transfer of the data needed to show it to the USA; if you decline, no ad is shown and the ad software never runs. You can change your choice anytime in Settings → Privacy. Details below. Users in Türkiye can find the KVKK notice in the <a href="privacy-policy.html#kvkk">Turkish version</a> of this policy.</p>
 
 <h2>What the game itself does not collect</h2>
 <p>The app's own code never collects, requests, or transmits any of the following:</p>
@@ -56,15 +56,17 @@
 </ul>
 
 <h2>What the ad software collects</h2>
-<p>Ads are served by <strong>Unity Ads</strong> (Unity Technologies). The data collected goes to Unity and is used for advertising. If you allowed personalized ads, it is collected from game launch; otherwise only when you choose to watch an ad, and Unity is told not to personalize ads (from version 1.0.3 a region-independent &quot;non-behavioral ads&quot; flag is also sent). Unity processes this data on servers outside your country, mainly in the United States:</p>
+<p>Ads are served by <strong>Unity Ads</strong> (Unity Technologies). The data collected goes to Unity, which uses it for advertising, analytics, app functionality (running the ad service) and fraud prevention (per Unity's Google Play data safety disclosure). If you allowed personalized ads, it is collected from game launch; otherwise only when you choose to watch an ad, and Unity is told not to personalize ads (from version 1.0.4 a region-independent &quot;non-behavioral ads&quot; flag is also sent). Unity processes this data on servers outside your country, mainly in the United States:</p>
 <div class="tablo"><table><thead><tr>
 <th>Collected</th>
 <th>Purpose</th>
 </tr></thead><tbody>
-<tr><td>Advertising ID</td><td>Selecting ads, avoiding showing you the same ad repeatedly, fraud prevention</td></tr>
-<tr><td>Approximate location (from IP address, country/region level)</td><td>Showing ads relevant to your region</td></tr>
-<tr><td>In-app interactions (ad shown, watched, skipped)</td><td>Ad measurement and reporting</td></tr>
-<tr><td>Device technical details (model, OS version, language, network type)</td><td>Showing ads compatible with your device</td></tr>
+<tr><td>Approximate location (from IP address, country/region level)</td><td>Advertising, analytics, app functionality, fraud prevention and security</td></tr>
+<tr><td>Unity user ID (an identifier Unity creates for this installation)</td><td>App functionality (running the ad service)</td></tr>
+<tr><td>Interactions within the ad (ad shown, tapped, watched, skipped; taps during gameplay are not collected)</td><td>Advertising, analytics, fraud prevention and security</td></tr>
+<tr><td>App usage times</td><td>Advertising, analytics, fraud prevention and security</td></tr>
+<tr><td>Diagnostics (how the ad software runs and its errors)</td><td>App functionality, analytics</td></tr>
+<tr><td>Device identifiers and technical details (advertising ID, model, OS version, language, network type)</td><td>Advertising, analytics, app functionality, fraud prevention and security</td></tr>
 </tbody></table></div>
 <p>Blue Labs Games never sees or stores any of this; the data goes directly to Unity. Unity's own policy: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a></p>
 <h3>Your ad choices</h3>
@@ -84,6 +86,9 @@
 <tr><td>Saved game</td><td>In-game calendar, cash, buildings bought, flats, the fictional tenants the game generates and their satisfaction, renovations, event log</td></tr>
 <tr><td>Language</td><td>Turkish or English</td></tr>
 <tr><td>Sound settings</td><td>Music, ambience and effect volumes</td></tr>
+<tr><td>Consent records</td><td>Whether you consented to personalized ads and (if you did not) whether you consented to the data transfer; yes/no only</td></tr>
+<tr><td>Rating flag</td><td>That the rating prompt has already been shown; it is shown only once</td></tr>
+<tr><td>Corrupted-save backup</td><td>If the saved game cannot be read (for example, it is corrupted), its raw contents are backed up once before a new game starts; created only in that case</td></tr>
 </tbody></table></div>
 <p>Tenant names and faces in the game are generated at random by the game itself; they do not belong to real people.</p>
 <p>This information:</p>
@@ -91,9 +96,10 @@
 <li>is kept in the app's own private area (Android <code>SharedPreferences</code>),</li>
 <li>is <strong>never sent to us or to any server of ours</strong> and is not shared with other apps,</li>
 <li>may be included in Android's own device backup to your Google account if you have turned backup on in your phone's settings; that backup is handled by Google, and Blue Labs Games has no access to it,</li>
-<li>is deleted entirely when you uninstall the app, or via Settings → Apps → Rentville → Storage → Clear data. "Restart" in the game also deletes the saved game.</li>
+<li>is deleted entirely when you uninstall the app, or via Settings → Apps → Rentville → Storage → Clear data. "Restart" in the game deletes only the saved game; settings, consent records and any corrupted-save backup remain. Use "Clear data" above to remove all of them.</li>
 </ul>
-<p>It is not personal data and does not identify you.</p>
+<p>This information does not identify you and never reaches us.</p>
+<p>The &quot;Rate the game&quot; button in Settings and the one-time in-game rating prompt work through Google Play; any data processed there is subject to Google's privacy policy and does not reach us.</p>
 
 <h2>Permissions</h2>
 <p>Every permission the app requests comes from the ad software:</p>
